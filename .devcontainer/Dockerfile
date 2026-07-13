@@ -28,11 +28,10 @@ USER $USERNAME
 
 # Install general utils and deps
 RUN sudo apt-get update && sudo apt-get install -y \
-    lsof \
+    lsof curl zstd \
     git \
     build-essential libpq-dev
 
 # Install project dependencies
-RUN pip install transformers tiktoken
-RUN pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-
+RUN pip install chromadb ollama
+RUN curl -fsSL https://ollama.com/install.sh | sh

@@ -1,7 +1,7 @@
 {
-    "name": "pytorch-devcontainer",
+    "name": "chromadb-devcontainer",
     "dockerComposeFile": "docker-compose.yml",
-    "service": "pytorch-dev",
+    "service": "chromadb-dev",
     "workspaceFolder": "/proj",
     "customizations": {
     "vscode": {
