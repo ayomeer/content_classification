@@ -1,7 +1,7 @@
 services:
-  chromadb-dev: 
-    image: chromadb
-    container_name: chromadb_poc
+  pytorch-dev: 
+    image: huggingface:latest
+    container_name: pytorch-container
     network_mode: host  
     volumes:
       - ../:/proj/         
