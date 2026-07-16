@@ -1,5 +1,7 @@
 {
     "name": "pytorch-devcontainer",
+    "remoteUser": "user",
+    "updateRemoteUserUID": false,
     "dockerComposeFile": "docker-compose.yml",
     "service": "pytorch-dev",
     "workspaceFolder": "/proj",
